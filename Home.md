@@ -46,3 +46,7 @@ function! s:MyStatusLine()
         \ '%='.l:tags.l:m_r_f.l:pos.l:enc.l:ff.l:pct
 endfunction
 ```
+
+
+
+- https://github.com/sindresorhus/cli-spinners/blob/master/spinners.json
